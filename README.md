@@ -22,7 +22,7 @@ Also in use: Capacitor (Android), Celery, SQLAlchemy/Alembic, SRS/MediaMTX strea
 
 ## 🔗 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stevendiazpiedrahita)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/steven-diaz-piedrahita-b82690257/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/stevendiazpiedra01)
 
 - 🌐 Spanish (native) · English (B1) · Portuguese (A2+)
